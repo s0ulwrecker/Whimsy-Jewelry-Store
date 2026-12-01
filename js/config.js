@@ -2,7 +2,7 @@ window.STORE_CONFIG = {
   storeName: "Pastel Petal & Clay",
   apiEndpoint: "/api/proxy",
   gcashEndpoint: "/api/gcash",
-  merchantGcashNumber: "0917-123-4567",
+  merchantGcashNumber: "09496175925)",
   merchantGcashName: "Pastel Petal Crafts",
   shippingFee: 85,
   fallbackProducts: [
