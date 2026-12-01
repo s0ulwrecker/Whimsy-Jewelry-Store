@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact & Custom Orders | Pastel Petal & Clay</title>
+  <meta name="description" content="Message Pastel Petal & Clay for custom jewelry requests, order inquiries, or studio pop-up locations." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="brand">🌸 Pastel Petal & Clay</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Shop</a></li>
+        <li><a href="about.html">Our Story</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+      <button class="cart-btn open-cart-btn">🧺 Basket (<span class="cart-count">0</span>)</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 class="section-title">Say Hello or Request a Custom Piece</h1>
+    <p class="section-sub">Messages go straight to our studio inbox for fast replies</p>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:2rem;">
+      <div class="form-box">
+        <form id="contact-form">
+          <div class="form-group">
+            <label>Your Name</label>
+            <input type="text" id="c-name" required />
+          </div>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" id="c-email" required />
+          </div>
+          <div class="form-group">
+            <label>Topic</label>
+            <select id="c-subject">
+              <option>Custom Jewelry Request</option>
+              <option>Order & GCash Verification</option>
+              <option>Wholesale / Event Souvenirs</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Message</label>
+            <textarea id="c-message" rows="4" required placeholder="Describe your dream pastel piece or order number..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message ✨</button>
+        </form>
+      </div>
+
+      <div class="form-box">
+        <h3 style="margin-bottom:0.6rem;">📍 Studio Pop-Up & Pickup Spot</h3>
+        <p style="color:var(--text-muted);margin-bottom:1rem;">Tagum City, Davao del Norte, Philippines • Open Sat–Sun for local pickups</p>
+        <iframe
+          title="Studio Location Map"
+          src="https://www.openstreetmap.org/export/embed.html?bbox=125.7900%2C7.4350%2C125.8250%2C7.4600&layer=mapnik&marker=7.4478%2C125.8078"
+          style="width:100%;height:260px;border:2px solid var(--sage);border-radius:18px;"
+          loading="lazy">
+        </iframe>
+        <div class="socials" style="justify-content:flex-start;margin-top:1rem;">
+          <a href="https://instagram.com" target="_blank" rel="noopener">📸 @pastelpetalclay</a>
+          <a href="https://tiktok.com" target="_blank" rel="noopener">🎵 @pastelpetalclay</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p class="brand" style="justify-content:center;">🌸 Pastel Petal & Clay</p>
+    <p style="font-size:0.85rem;color:#7b7185;">© 2026 Pastel Petal & Clay</p>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/chatbot.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
