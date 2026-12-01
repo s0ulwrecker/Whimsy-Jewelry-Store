@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop Handmade Jewelry & Accessories | Pastel Petal & Clay</title>
+  <meta name="description" content="Browse all handmade polymer clay earrings, beaded pearl bracelets, pressed flower resin hair clips, and pastel phone charms." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="brand">🌸 Pastel Petal & Clay</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html" class="active">Shop</a></li>
+        <li><a href="about.html">Our Story</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="cart-btn open-cart-btn">🧺 Basket (<span class="cart-count">0</span>)</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 class="section-title">The Whimsy Collection</h1>
+    <p class="section-sub">Filter by craft category and add your favorites to your basket</p>
+
+    <div class="filter-bar">
+      <button class="filter-btn active" data-category="All">All Trinkets</button>
+      <button class="filter-btn" data-category="Earrings">Earrings</button>
+      <button class="filter-btn" data-category="Bracelets">Bracelets</button>
+      <button class="filter-btn" data-category="Hair Accessories">Hair Accessories</button>
+      <button class="filter-btn" data-category="Charms">Charms</button>
+    </div>
+
+    <div class="product-grid" id="catalog-products"></div>
+  </main>
+
+  <!-- Reuse the exact same Cart Modal & Footer from index.html -->
+  <div class="modal-backdrop" id="cart-modal">
+    <div class="modal-card">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem;">
+        <h3>🧺 Your Whimsy Basket</h3>
+        <button id="close-cart-btn" style="background:none;border:none;font-size:1.3rem;cursor:pointer;">✕</button>
+      </div>
+      <div id="cart-items-list"></div>
+      <p style="margin:1rem 0;font-weight:700;">Total: <span id="cart-total-amount">₱0</span></p>
+      <form id="checkout-form">
+        <div class="form-group"><input type="text" id="cust-name" placeholder="Full Name" required /></div>
+        <div class="form-group"><input type="email" id="cust-email" placeholder="Email Address" required /></div>
+        <div class="form-group"><input type="tel" id="cust-phone" placeholder="Mobile Number (09XX...)" required /></div>
+        <div class="form-group"><textarea id="cust-address" rows="2" placeholder="Complete Delivery Address" required></textarea></div>
+        <div class="gcash-box">
+          <strong>Pay via GCash</strong>
+          <p style="font-size:0.88rem;margin:0.3rem 0;">Send total payment to <strong>0917-123-4567</strong> (Pastel Petal Crafts), then enter your GCash Reference No.:</p>
+          <input type="text" id="gcash-ref" placeholder="GCash Ref No." required />
+        </div>
+        <button type="submit" class="btn btn-gcash">Confirm Order with GCash</button>
+      </form>
+    </div>
+  </div>
+
+  <footer>
+    <p class="brand" style="justify-content:center;">🌸 Pastel Petal & Clay</p>
+    <p style="font-size:0.85rem;color:#7b7185;">© 2026 Pastel Petal & Clay</p>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/chatbot.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
