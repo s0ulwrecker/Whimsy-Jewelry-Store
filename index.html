@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pastel Petal & Clay | Handmade Whimsy Jewelry & Accessories</title>
+  <meta name="description" content="Shop handmade polymer clay earrings, pastel pearl bracelets, pressed flower resin clips, and cottagecore accessories crafted with love in the Philippines." />
+  <meta name="keywords" content="handmade jewelry Philippines, polymer clay earrings, pastel accessories, whimsy jewelry, cottagecore gifts" />
+  <link rel="canonical" href="https://your-store.vercel.app/" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Store",
+    "name": "Pastel Petal & Clay",
+    "description": "Handmade whimsical jewelry and pastel accessories crafted by hand.",
+    "currenciesAccepted": "PHP",
+    "paymentAccepted": "GCash"
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="brand">🌸 Pastel Petal & Clay</a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="products.html">Shop</a></li>
+        <li><a href="about.html">Our Story</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="cart-btn open-cart-btn">🧺 Basket (<span class="cart-count">0</span>)</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <span class="badge">✨ 100% Handcrafted in Small Batches</span>
+        <h1>Whimsical Trinkets Made for Daydreamers</h1>
+        <p>Delicate polymer clay mushrooms, freshwater pearl bracelets, and pressed-flower resin clips in soothing sage, baby pink, and lavender hues.</p>
+        <a href="products.html" class="btn btn-primary">Explore Collection</a>
+        <a href="about.html" class="btn btn-secondary" style="margin-left:0.5rem;">Meet the Maker</a>
+      </div>
+      <div class="hero-collage">
+        <img src="assets/mushroom-earrings.jpg" alt="Mushroom clay earrings" />
+        <img src="assets/pastel-bracelet.jpg" alt="Pastel pearl bracelet" />
+        <img src="assets/resin-clip.jpg" alt="Pressed flower resin clip" />
+        <img src="assets/strawberry-charm.jpg" alt="Beaded strawberry phone charm" />
+      </div>
+    </section>
+
+    <section style="margin-top:4rem;">
+      <h2 class="section-title">Featured Studio Favorites</h2>
+      <p class="section-sub">Fresh from our workbench — ready to ship nationwide via GCash checkout</p>
+      <div class="product-grid" id="featured-products"></div>
+    </section>
+
+    <section style="margin-top:4rem;">
+      <h2 class="section-title">Love Notes from Customers</h2>
+      <p class="section-sub">Verified reviews saved directly in our studio journal</p>
+      <div class="review-grid" id="reviews-container"></div>
+
+      <div class="form-box" style="max-width:600px;margin:0 auto;">
+        <h3 style="margin-bottom:0.8rem;">Leave a Whimsy Review</h3>
+        <form id="review-form">
+          <div class="form-group">
+            <label>Your Name</label>
+            <input type="text" id="rev-name" required placeholder="e.g. Hannah R." />
+          </div>
+          <div class="form-group">
+            <label>Item Purchased</label>
+            <input type="text" id="rev-item" required placeholder="e.g. Mushroom & Daisy Clay Earrings" />
+          </div>
+          <div class="form-group">
+            <label>Rating</label>
+            <select id="rev-rating">
+              <option value="5">★★★★★ (5/5)</option>
+              <option value="4">★★★★☆ (4/5)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Your Review</label>
+            <textarea id="rev-comment" rows="3" required placeholder="Tell us how you liked your handmade piece!"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Post Review</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- GCash Cart & Checkout Modal -->
+  <div class="modal-backdrop" id="cart-modal">
+    <div class="modal-card">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem;">
+        <h3>🧺 Your Whimsy Basket</h3>
+        <button id="close-cart-btn" style="background:none;border:none;font-size:1.3rem;cursor:pointer;">✕</button>
+      </div>
+      <div id="cart-items-list"></div>
+      <p style="margin:1rem 0;font-weight:700;">Total: <span id="cart-total-amount">₱0</span></p>
+
+      <form id="checkout-form">
+        <div class="form-group"><input type="text" id="cust-name" placeholder="Full Name" required /></div>
+        <div class="form-group"><input type="email" id="cust-email" placeholder="Email Address" required /></div>
+        <div class="form-group"><input type="tel" id="cust-phone" placeholder="Mobile Number (09XX...)" required /></div>
+        <div class="form-group"><textarea id="cust-address" rows="2" placeholder="Complete Delivery Address" required></textarea></div>
+
+        <div class="gcash-box">
+          <strong>Pay via GCash</strong>
+          <p style="font-size:0.88rem;margin:0.3rem 0;">Send total payment to <strong>0917-123-4567</strong> (Pastel Petal Crafts) or scan QR, then paste your 13-digit GCash Reference No. below:</p>
+          <input type="text" id="gcash-ref" placeholder="GCash Ref No. (e.g. 9012345678901)" required />
+        </div>
+
+        <button type="submit" class="btn btn-gcash">Confirm Order with GCash</button>
+      </form>
+    </div>
+  </div>
+
+  <footer>
+    <p class="brand" style="justify-content:center;">🌸 Pastel Petal & Clay</p>
+    <div class="socials">
+      <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://tiktok.com" target="_blank" rel="noopener">TikTok</a>
+      <a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a>
+    </div>
+    <p style="font-size:0.85rem;color:#7b7185;">© 2026 Pastel Petal & Clay • Handmade Jewelry & Accessories</p>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/chatbot.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
