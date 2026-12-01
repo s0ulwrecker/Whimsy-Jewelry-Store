@@ -1,0 +1,27 @@
+whimsy-crafts-store/
+├── index.html
+├── about.html
+├── products.html
+├── contact.html
+├── sitemap.xml
+├── robots.txt
+├── vercel.json
+├── assets/
+│   ├── mushroom-earrings.jpg
+│   ├── pastel-bracelet.jpg
+│   ├── resin-clip.jpg
+│   ├── strawberry-charm.jpg
+│   └── gcash-qr.png          <-- Add your personal/merchant GCash QR here
+├── css/
+│   └── styles.css
+├── js/
+│   ├── config.js
+│   ├── api.js
+│   ├── cart.js
+│   ├── chatbot.js
+│   └── main.js
+├── api/
+│   ├── proxy.js
+│   └── gcash.js
+└── gas/
+    └── Code.gs               <-- Paste into script.google.com (not deployed to Vercel)
